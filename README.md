@@ -53,9 +53,12 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=simarrr-1628&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF&ring_color=8B5CF6" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simarrr-1628&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&text_color=E9D5FF&langs_count=8" />
+<a href="https://github.com/simarrr-1628">
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=simarrr-1628&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF" />
+</a>
+<a href="https://github.com/simarrr-1628">
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=simarrr-1628&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&text_color=E9D5FF&langs_count=8" />
+</a>
 
 </div>
 
@@ -96,18 +99,13 @@
 <div align="center">
 
 <a href="https://github.com/simarrr-1628/vedic-astrology-llm-core">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=simarrr-1628&repo=vedic-astrology-llm-core&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=simarrr-1628&repo=vedic-astrology-llm-core&theme=github_dark&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF&border_color=8B5CF6" width="49%" />
 </a>
 <a href="https://github.com/simarrr-1628/predictive-maintenance-ml">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=simarrr-1628&repo=predictive-maintenance-ml&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api/pin/?username=simarrr-1628&repo=predictive-maintenance-ml&theme=github_dark&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF&border_color=8B5CF6" width="49%" />
 </a>
 
-<a href="https://github.com/simarrr-1628/AISummarizer">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=simarrr-1628&repo=AISummarizer&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF" width="49%" />
-</a>
-<a href="https://github.com/simarrr-1628/AI-Virtual-Mouse">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=simarrr-1628&repo=AI-Virtual-Mouse&hide_border=true&bg_color=0D0B14&title_color=C4B5FD&icon_color=8B5CF6&text_color=E9D5FF" width="49%" />
-</a>
+</div>
 
 </div>
 
