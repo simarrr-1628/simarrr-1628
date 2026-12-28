@@ -3,7 +3,7 @@
 
 # Hi there, I'm Simarrrjyot Kaur 👋
 
-### MCA Student | Aspiring Data Scientist | Machine Learning Enthusiast
+### MCA Student 
 
 *Building, learning and exploring technology one project at a time.*
 
@@ -20,8 +20,8 @@
 ## 👩‍💻 About Me
 
 - 🎓 MCA Student interested in software development and intelligent systems.
-- 🌱 Currently learning **Data Science, Machine Learning and Backend Technologies**.
-- 🤖 Exploring AI, LLMs, predictive analytics and real-world applications.
+- 🌱 Currently learning.
+- 🤖 Exploring real-world applications.
 - 💻 Interested in building practical projects that solve meaningful problems.
 - 📚 Continuously learning new technologies and improving my development skills.
 
